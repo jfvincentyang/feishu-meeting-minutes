@@ -1,0 +1,28 @@
+{
+  "name": "feishu-meeting-minutes",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "飞书会议纪要生成器 - 从妙记 URL 自动生成结构化会议纪要和 PDF",
+  "main": "scripts/generate_minutes.mjs",
+  "bin": {
+    "feishu-minutes": "./scripts/generate_minutes.mjs"
+  },
+  "scripts": {
+    "start": "node scripts/generate_minutes.mjs",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "meeting",
+    "minutes",
+    "飞书",
+    "会议纪要"
+  ],
+  "author": "jfvincentyang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jfvincentyang/feishu-meeting-minutes.git"
+  }
+}
